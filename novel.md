@@ -89,3 +89,5 @@ permalink: /novel/
 <br>
 
 ### **短篇**
+
+[小红帽](/blog/novels/短篇/小红帽)
