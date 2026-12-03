@@ -91,3 +91,5 @@ permalink: /novel/
 ### **短篇**
 
 [小红帽](/blog/novels/短篇/小红帽)
+
+[月圆之夜（上）](/novels/短篇/月圆之夜（上）)
