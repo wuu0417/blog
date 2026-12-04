@@ -65,3 +65,29 @@ permalink: /notice/
 随心所欲，没心没肺，又不掉链子。
 
 太宰先生的心态 + 蝙蝠侠的执行力，这就是顶级生活状态。
+
+<br>
+
+---
+
+<br>
+
+伯克希尔-哈撒韦公司官网：[链接](https://berkshirehathaway.com)
+
+Charles Thomas Munger（1924年1月1日—2023年11月28日）
+
+Warren Edward Buffett（1930年8月30日—2026年12月1日）
+
+<br>
+
+京瓷公司官网：[链接](https://global.kyocera.com/)
+
+公益财团法人稻盛财团：[链接](https://www.inamori-f.or.jp/en/)
+
+稻盛和夫（1932年1月21日—2022年8月24日）
+
+<br>
+
+步步高集团官网：[链接](https://www.eebbk.com/)
+
+段永平的雪球账号：[链接](https://xueqiu.com/u/1247347556)
