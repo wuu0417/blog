@@ -91,3 +91,9 @@ Warren Edward Buffett（1930年8月30日—2026年12月1日）
 步步高集团官网：[链接](https://www.eebbk.com/)
 
 段永平的雪球账号：[链接](https://xueqiu.com/u/1247347556)
+
+<br>
+
+Thatgamecompany官网：[链接](https://thatgamecompany.com/)
+
+Sky光遇：[链接](https://www.thatskygame.com/)
