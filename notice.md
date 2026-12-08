@@ -18,28 +18,6 @@ permalink: /notice/
 
 <br>
 
-**博客半停更声明**
-
-由于我认为目前已有的博文已经可以概括我的所有想法，一切行动依据与疑问都可以从这些留存的博文中找到。
-
-所以，很荣幸地宣布，博客进入半停更状态。我已经不需要记录新想法了，只需要回来看这些已有的想法就可以为我提供依据了(⁠｡⁠•̀⁠ᴗ⁠-⁠)⁠✧
-
-习惯记录自己的想法是一个好习惯，这个习惯从高中时期的QQ空间起，我已经延续了快6年。
-
-今后可能会以写小说为主要爱好，而今后如果要更新博文必须满足一个标准：
-
-***这是此前所有博文中都没有出现过的全新想法。***
-
-否则容易陷入重复。
-
-再次祝你天天开心。
-
-<br>
-
----
-
-<br>
-
 推荐我很喜欢的一个博主，也是我的偶像：
 
 [编程随想的博客](https://program-think.blogspot.com)
@@ -54,25 +32,15 @@ permalink: /notice/
 
 <br>
 
-偷偷在这里放一下蝙蝠侠的IP官网：[链接🔗](https://www.dc.com/batman)
-
-为什么喜欢蝙蝠侠：
-
-他有着超越常人的智商和执行力，但却没有把能力用于犯罪，而是用在维护哥谭的秩序上。
-
-但蝙蝠侠缺少一个东西：太宰治的心态。
-
-随心所欲，没心没肺，又不掉链子。
-
-太宰先生的心态 + 蝙蝠侠的执行力，这就是顶级生活状态。
+**名人墙**
 
 <br>
 
----
+蝙蝠侠IP：[链接🔗](https://www.dc.com/batman)
 
 <br>
 
-伯克希尔-哈撒韦公司官网：[链接](https://berkshirehathaway.com)
+伯克希尔-哈撒韦公司官网：[链接🔗](https://berkshirehathaway.com)
 
 Charles Thomas Munger（1924年1月1日—2023年11月28日）
 
@@ -80,20 +48,20 @@ Warren Edward Buffett（1930年8月30日—2026年12月1日）
 
 <br>
 
-京瓷公司官网：[链接](https://global.kyocera.com/)
+京瓷公司官网：[链接🔗](https://global.kyocera.com/)
 
-公益财团法人稻盛财团：[链接](https://www.inamori-f.or.jp/en/)
+公益财团法人稻盛财团：[链接🔗](https://www.inamori-f.or.jp/en/)
 
 稻盛和夫（1932年1月21日—2022年8月24日）
 
 <br>
 
-步步高集团官网：[链接](https://www.eebbk.com/)
+步步高集团官网：[链接🔗](https://www.eebbk.com/)
 
-段永平的雪球账号：[链接](https://xueqiu.com/u/1247347556)
+段永平的雪球账号：[链接🔗](https://xueqiu.com/u/1247347556)
 
 <br>
 
-Thatgamecompany官网：[链接](https://thatgamecompany.com/)
+Thatgamecompany官网：[链接🔗](https://thatgamecompany.com/)
 
-Sky光遇：[链接](https://www.thatskygame.com/)
+Sky光遇：[链接🔗](https://www.thatskygame.com/)
