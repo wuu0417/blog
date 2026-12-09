@@ -38,6 +38,8 @@ permalink: /notice/
 
 蝙蝠侠IP：[链接🔗](https://www.dc.com/batman)
 
+Narcissu游戏企划：[链接🔗](https://stage-nana.sakura.ne.jp/narcissu.htm)
+
 <br>
 
 伯克希尔-哈撒韦公司官网：[链接🔗](https://berkshirehathaway.com)
