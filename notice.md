@@ -40,6 +40,8 @@ permalink: /notice/
 
 Narcissu游戏企划：[链接🔗](https://stage-nana.sakura.ne.jp/narcissu.htm)
 
+MIU404专题页：[链接🔗](https://www.tbs.co.jp/MIU404_TBS/)
+
 <br>
 
 伯克希尔-哈撒韦公司官网：[链接🔗](https://berkshirehathaway.com)
