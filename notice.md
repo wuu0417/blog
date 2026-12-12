@@ -32,7 +32,7 @@ permalink: /notice/
 
 <br>
 
-**名人墙**
+**名人堂**
 
 <br>
 
@@ -67,3 +67,11 @@ Warren Edward Buffett（1930年8月30日—2026年12月1日）
 Thatgamecompany官网：[链接🔗](https://thatgamecompany.com/)
 
 Sky光遇：[链接🔗](https://www.thatskygame.com/)
+
+<br>
+
+洛克菲勒基金会：[链接🔗](https://www.rockefellerfoundation.org)
+
+John Davison Rockefeller（1839年7月8日—1937年5月23日）
+
+洛克菲勒写给儿子的38封信：[链接🔗](https://github.com/wuu0417/private-repository/blob/main/backup/%E6%B4%9B%E5%85%8B%E8%8F%B2%E5%8B%92%E5%86%99%E7%BB%99%E5%84%BF%E5%AD%90%E7%9A%8438%E5%B0%81%E4%BF%A1.md)
