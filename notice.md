@@ -76,4 +76,4 @@ Sky光遇：[链接🔗](https://www.thatskygame.com/)
 
 John Davison Rockefeller（1839年7月8日—1937年5月23日）
 
-洛克菲勒写给儿子的38封信：[链接🔗](https://github.com/wuu0417/private-repository/raw/refs/heads/main/backup/%E6%B4%9B%E5%85%8B%E8%8F%B2%E5%8B%92%E7%95%99%E7%B5%A6%E5%85%92%E5%AD%90%E7%9A%8438%E5%B0%81%E4%BF%A1.pdf)
+洛克菲勒写给儿子的38封信：[链接🔗](https://github.com/wuu0417/private-repository/blob/main/backup/%E6%B4%9B%E5%85%8B%E8%8F%B2%E5%8B%92%E7%95%99%E7%B5%A6%E5%85%92%E5%AD%90%E7%9A%8438%E5%B0%81%E4%BF%A1.pdf)
