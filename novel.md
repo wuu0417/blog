@@ -86,6 +86,8 @@ permalink: /novel/
 
 [前言](/blog/novels/万分之一/前言)
 
+[第一手记](/blog/novels/万分之一/第一手记)
+
 <br>
 
 ### **短篇**
