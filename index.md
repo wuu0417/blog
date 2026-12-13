@@ -3,7 +3,7 @@ layout: home
 title: 首页
 ---
 
-请阅读 [博客声明](https://wuu0417.github.io/blog/notice)
+请阅读 [博客声明](https://wuu0417.github.io/blog/notice)  [遵守中国法律之声明](https://wuu0417.github.io/blog/goverment/)
 
 🦊🙏 **INTJ/P**
 
