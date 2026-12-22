@@ -58,10 +58,16 @@ John Davison Rockefeller（1839年7月8日—1937年5月23日）
 
 <br>
 
-推荐我很喜欢的一个博主，也是我的偶像：
+### 知识&眼界
+
+<br>
 
 [编程随想的博客](https://program-think.blogspot.com)
 
-由于我的博客都是记录与个人生活有关的想法，而在编程随想的博客里，可以学到更多面向读者写作的知识。我自己的一些知识也来源于他的博客。
+[小Lin说](https://youtube.com/@xiao_lin_shuo)
 
-如果你处在中国大陆的网络环境里，请确保在翻墙状态下进入他的博客，否则无法连接。
+[大时叔叔](https://youtube.com/@spacenw)
+
+[Links TV](https://youtube.com/@linksphotograph)
+
+[正确君](https://youtube.com/@zhengquejun)
